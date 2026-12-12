@@ -1,33 +1,20 @@
-- 🔭 I’m currently working on ... Samsung
-- 🌱 I’m currently learning ... C/Embeddid & CPP/Algorithm
-- 👯 I’m looking to collaborate on ... Embeddid drone project partner
+![Kim SungHyum — Embedded Engineer, Wireless Communications](./assets/signal.svg)
 
-# Kim SungHyum 
+삼성전자 **System LSI 사업부**에서 **Exynos 모뎀**의 무선통신을 담당하는 임베디드 엔지니어입니다.
 
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKKimC&count_bg=%237086E7&title_bg=%233447CB&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
+`C`와 `C++`로 임베디드 시스템을 다루며, 제한된 메모리로 실시간 데이터를 처리하는 방법에 관심이 많습니다.
 
-# Skills
-### Getting used
-![C](https://img.shields.io/badge/C-A8B9CC.svg?&style=for-the-badge&logo=C&logoColor=white)
-![C++](https://img.shields.io/badge/CPP-00599C.svg?&style=for-the-badge&logo=cplusplus&logoColor=white)
+## Selected projects
 
-### Tried Using
-![Octave](https://img.shields.io/badge/Octave-0790C0.svg?&style=for-the-badge&logo=Octave&logoColor=white)
-![Matlab](https://img.shields.io/badge/Matlab-000000.svg?&style=for-the-badge&logo=Matlab&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=Java&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF.svg?&style=for-the-badge&logo=Kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=Python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?&style=for-the-badge&logo=JavaScript&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84.svg?&style=for-the-badge&logo=Android&logoColor=white)
+**[SSD Simulator](https://github.com/KKimC/SSD_project_Team_B)** · `Python` `pytest` · 팀 프로젝트  
+SSD [명령 버퍼](https://github.com/KKimC/SSD_project_Team_B/blob/main/src/ssd.py#L8-L67)를 시뮬레이션합니다. 같은 주소에 여러 번 쓰면 마지막 값만 남기고, 연속된 삭제 요청은 묶어서 처리합니다.
 
+**[ProblemSolve](https://github.com/KKimC/ProblemSolve)** · `C++`  
+백준 문제 풀이 모음입니다. [최소 힙](https://github.com/KKimC/ProblemSolve/blob/main/%EB%B0%B1%EC%A4%80/Silver/1927.%E2%80%85%EC%B5%9C%EC%86%8C%E2%80%85%ED%9E%99/%EC%B5%9C%EC%86%8C%E2%80%85%ED%9E%99.cc)은 우선순위 큐로, [회의실 배정](https://github.com/KKimC/ProblemSolve/blob/main/%EB%B0%B1%EC%A4%80/Silver/1931.%E2%80%85%ED%9A%8C%EC%9D%98%EC%8B%A4%E2%80%85%EB%B0%B0%EC%A0%95/%ED%9A%8C%EC%9D%98%EC%8B%A4%E2%80%85%EB%B0%B0%EC%A0%95.cc)은 종료 시각을 기준으로 한 그리디 알고리즘으로 풀었습니다.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?&style=for-the-badge&logo=HTML5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?&style=for-the-badge&logo=CSS3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?&style=for-the-badge&logo=MySQL&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000.svg?&style=for-the-badge&logo=Oracle&logoColor=white)
+**[LittleStar](https://github.com/KKimC/LittleStar)** · `Kotlin` `Android`  
+피아노 연습 앱입니다. [악보 화면](https://github.com/KKimC/LittleStar/blob/master/app/src/main/java/com/example/littlestar/feature/viewer/PracticeViewerScreen.kt)에서 손글씨로 메모를 남기거나 연주를 녹음할 수 있습니다.
 
- 
-# :mailbox_with_mail: Contacts
-[![Tech Blog Badge](http://img.shields.io/badge/Blog-black?style=flat-square&logo=Tistory&link=https://physicstocom.tistory.com/)](https://physicstocom.tistory.com/)
-[![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:coderksh@gmail.com)](mailto:coderksh@gmail.com)
-[![Naver Badge](https://img.shields.io/badge/Naver-03C75A?style=flat-square&logo=Naver&logoColor=white&link=mailto:rla04116@naver.com)](mailto:nsn04116@naver.com)
+---
+
+[Tech Blog](https://physicstocom.tistory.com/) · [Gmail](mailto:coderksh@gmail.com) · [Naver Mail](mailto:nsn04116@naver.com)
